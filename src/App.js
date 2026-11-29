@@ -7,6 +7,8 @@ import Factorial from './components/HomeWork/Factorial';
 import Power from './components/HomeWork/Power';
 import Fibonacci from './components/HomeWork/Fibonacci';
 
+import data from './db.json';
+
 function App() {
     let menu =
     {
@@ -17,15 +19,17 @@ function App() {
         "Контакты": "/contacts"
 
     }
+
+    let db = data.people;
     return (
         <div className="App">
             <Header />
             <Nav menu={menu} />
-            <Main />
-            <Factorial number={5} />
-            <Power />
-            <Fibonacci/>
-            <Footer />
+            <Main db={ db }  />  
+            {/* <Factorial number={5} /> */}
+             {/* <Power />  */}
+            {/* <Fibonacci/>  */}
+             {/* <Footer />   */}
         </div>
     );
 }
